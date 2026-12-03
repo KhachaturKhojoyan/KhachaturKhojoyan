@@ -1,4 +1,4 @@
-# 💫 About Me
+Hi, I'm Khachatur 👋
 
 I'm a 4th-year Programming student at Yerevan State College of Informatics, passionate about software development, artificial intelligence, and emerging technologies.
 
@@ -106,9 +106,6 @@ An interactive credit card interface that simulates a physical card. It identifi
   <img src="https://streak-stats.demolab.com/?user=KhachaturKhojoyan&theme=dark&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=KhachaturKhojoyan&theme=dark&hide_border=true&layout=compact" />
-</p>
 
 ---
 
